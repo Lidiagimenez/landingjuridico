@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1b1d22"/>
+  <rect x="54" y="54" width="1092" height="522" rx="14" fill="#f7f3ec"/>
+  <rect x="94" y="94" width="1012" height="442" rx="10" fill="#fffbf4"/>
+  <text x="126" y="255" fill="#1b1d22" font-family="Georgia, serif" font-size="92" font-weight="700">Aurum Legal</text>
+  <text x="132" y="322" fill="#7a3f2c" font-family="Arial, sans-serif" font-size="32" letter-spacing="6">ESTUDIO JURIDICO PREMIUM</text>
+  <text x="132" y="398" fill="#50545c" font-family="Arial, sans-serif" font-size="30">Estrategia legal senior para empresas, patrimonios y disputas sensibles.</text>
+  <g transform="translate(915 165)" stroke="#c59b52" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M90 0v178"/>
+    <path d="M0 178h180"/>
+    <path d="M90 0L12 58h156z"/>
+    <path d="M12 58l-42 92h84z"/>
+    <path d="M168 58l-42 92h84z"/>
+  </g>
+</svg>

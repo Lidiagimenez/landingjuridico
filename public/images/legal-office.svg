@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">Despacho juridico premium</title>
+  <desc id="desc">Interior elegante de estudio juridico con mesa, biblioteca, balanza y luz calida.</desc>
+  <rect width="1200" height="1500" fill="#d9c7ac"/>
+  <rect x="74" y="76" width="1052" height="1348" rx="18" fill="#f6efe5"/>
+  <rect x="116" y="116" width="968" height="690" fill="#273038"/>
+  <g fill="#8b6a3b">
+    <rect x="166" y="164" width="92" height="594"/>
+    <rect x="286" y="164" width="92" height="594"/>
+    <rect x="406" y="164" width="92" height="594"/>
+    <rect x="526" y="164" width="92" height="594"/>
+    <rect x="646" y="164" width="92" height="594"/>
+    <rect x="766" y="164" width="92" height="594"/>
+    <rect x="886" y="164" width="92" height="594"/>
+  </g>
+  <g fill="#efe1ca">
+    <rect x="181" y="190" width="62" height="122"/>
+    <rect x="301" y="226" width="62" height="166"/>
+    <rect x="421" y="188" width="62" height="116"/>
+    <rect x="541" y="248" width="62" height="192"/>
+    <rect x="661" y="206" width="62" height="148"/>
+    <rect x="781" y="240" width="62" height="188"/>
+    <rect x="901" y="198" width="62" height="126"/>
+    <rect x="181" y="360" width="62" height="216"/>
+    <rect x="301" y="440" width="62" height="268"/>
+    <rect x="421" y="352" width="62" height="220"/>
+    <rect x="541" y="492" width="62" height="214"/>
+    <rect x="661" y="404" width="62" height="270"/>
+    <rect x="781" y="478" width="62" height="226"/>
+    <rect x="901" y="378" width="62" height="284"/>
+  </g>
+  <rect x="122" y="806" width="956" height="70" fill="#7a3f2c"/>
+  <rect x="204" y="914" width="792" height="238" rx="20" fill="#43291f"/>
+  <path d="M253 914h694l-70 238H323z" fill="#6f3b28"/>
+  <rect x="316" y="1016" width="568" height="42" rx="10" fill="#c59b52"/>
+  <g stroke="#c59b52" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M600 436v210"/>
+    <path d="M487 646h226"/>
+    <path d="M600 436l-132 92h264z"/>
+    <path d="M468 528l-64 142h128z"/>
+    <path d="M732 528l-64 142h128z"/>
+    <path d="M380 670h176"/>
+    <path d="M644 670h176"/>
+  </g>
+  <circle cx="600" cy="432" r="28" fill="#c59b52"/>
+  <rect x="482" y="646" width="236" height="28" rx="14" fill="#c59b52"/>
+  <rect x="450" y="1196" width="300" height="34" rx="17" fill="#1b1d22"/>
+  <rect x="356" y="1230" width="488" height="42" rx="21" fill="#1b1d22"/>
+  <path d="M74 1030c170-76 354-88 552-34 180 49 338 40 500-42v470H74z" fill="#1b1d22" opacity=".11"/>
+</svg>
